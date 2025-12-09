@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bianca Maria Ionita | Creative Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap');
+
+        :root {
+            --primary: #7e22ce;
+            --secondary: #f3e8ff;
+            --dark: #1f2937;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #7e22ce, #db2777);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.15);
+        }
+
+        .blob {
+            position: absolute;
+            filter: blur(40px);
+            z-index: -1;
+            opacity: 0.4;
+        }
+        
+        @keyframes blob {
+            0% { transform: translate(0px, 0px) scale(1); }
+            33% { transform: translate(30px, -50px) scale(1.1); }
+            66% { transform: translate(-20px, 20px) scale(0.9); }
+            100% { transform: translate(0px, 0px) scale(1); }
+        }
+        
+        .animate-blob {
+            animation: blob 7s infinite;
+        }
+        
+        .animation-delay-2000 {
+            animation-delay: 2s;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <span class="text-xl font-bold font-serif text-purple-700">BMI.</span>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-purple-700 transition">Home</a>
+                    <a href="#about" class="text-gray-600 hover:text-purple-700 transition">About</a>
+                    <a href="#projects" class="text-gray-600 hover:text-purple-700 transition">Projects</a>
+                    <a href="#cv" class="text-gray-600 hover:text-purple-700 transition">CV</a>
+                    <a href="#contact" class="px-4 py-2 bg-purple-700 text-white rounded-full hover:bg-purple-800 transition">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 overflow-hidden min-h-screen flex items-center">
+        <!-- Background Blobs -->
+        <div class="blob bg-purple-300 w-64 h-64 rounded-full top-0 left-0 mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+        <div class="blob bg-pink-300 w-64 h-64 rounded-full top-0 right-0 mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col-reverse md:flex-row items-center gap-12">
+            <!-- Text Content -->
+            <div class="w-full md:w-1/2 space-y-6">
+                <p class="text-purple-600 font-semibold tracking-wide uppercase">Communication Student & Creative Strategist</p>
+                <h1 class="text-5xl md:text-6xl font-bold leading-tight">
+                    Hello, I'm <br>
+                    <span class="gradient-text">Bianca Maria Ionita</span>
+                </h1>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    I am a curious and determined Communication Management student based in Eindhoven. I specialize in bridging cultures, solving wicked problems through creative strategy, and driving social impact.
+                </p>
+                <div class="flex gap-4 pt-4">
+                    <a href="#projects" class="px-8 py-3 bg-gray-900 text-white rounded-lg hover:bg-gray-800 transition shadow-lg">View My Work</a>
+                    <a href="#contact" class="px-8 py-3 border-2 border-gray-900 text-gray-900 rounded-lg hover:bg-gray-50 transition">Let's Talk</a>
+                </div>
+                
+                <!-- Social Links -->
+                <div class="flex gap-4 pt-6 text-2xl text-gray-500">
+                    <a href="#" class="hover:text-purple-600"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="hover:text-purple-600"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <!-- Profile Image Container -->
+            <div class="w-full md:w-1/2 flex justify-center relative">
+                <div class="relative w-72 h-72 md:w-96 md:h-96">
+                    <!-- Purple/Pink Gradient Bubble Effect -->
+                    <div class="absolute inset-0 bg-gradient-to-tr from-purple-600 to-pink-600 rounded-full blur-lg opacity-50 transform translate-y-4"></div>
+                    
+                    <!-- NEW PHOTO HERE -->
+                    <img src="WhatsApp Image 2025-12-09 at 13.11.10.jpg" alt="Bianca Maria Ionita" class="relative w-full h-full object-cover rounded-full border-4 border-white shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8">Who Am I?</h2>
+            <p class="text-xl text-gray-600 leading-relaxed mb-12">
+                I am a social person, sensitive and curious about learning and growing personally and professionally. I believe in respect for everyone in all interactions. My interpersonal skills help me build strong relationships, while my determination drives me to consistently achieve goals and contribute effectively to team success.
+            </p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="p-4 bg-purple-50 rounded-xl">
+                    <i class="fas fa-language text-3xl text-purple-600 mb-2"></i>
+                    <h3 class="font-bold">Multilingual</h3>
+                    <p class="text-sm text-gray-500">Romanian, Italian, English (C1), Dutch (Learning)</p>
+                </div>
+                <div class="p-4 bg-purple-50 rounded-xl">
+                    <i class="fas fa-globe-europe text-3xl text-purple-600 mb-2"></i>
+                    <h3 class="font-bold">International</h3>
+                    <p class="text-sm text-gray-500">Lived in Italy, Romania & Netherlands</p>
+                </div>
+                <div class="p-4 bg-purple-50 rounded-xl">
+                    <i class="fas fa-hands-helping text-3xl text-purple-600 mb-2"></i>
+                    <h3 class="font-bold">Volunteer</h3>
+                    <p class="text-sm text-gray-500">Active in social causes & community work</p>
+                </div>
+                <div class="p-4 bg-purple-50 rounded-xl">
+                    <i class="fas fa-lightbulb text-3xl text-purple-600 mb-2"></i>
+                    <h3 class="font-bold">Strategist</h3>
+                    <p class="text-sm text-gray-500">Creative problem solving & Analysis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-purple-600 font-semibold tracking-wide uppercase">Portfolio</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2">Featured Projects</h2>
+                <p class="text-gray-600 mt-4">A selection of my work in strategy, research, and communication.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Project 1: Vlisco -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm card-hover border border-gray-100 flex flex-col">
+                    <div class="h-48 bg-gradient-to-r from-yellow-400 to-orange-500 flex items-center justify-center">
+                        <h3 class="text-white text-3xl font-serif font-bold">VLISCO</h3>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-xs font-bold">Marketing</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-bold">Research</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Rebranding Vlisco for Gen Z</h3>
+                        <p class="text-gray-600 text-sm mb-4 flex-1">
+                            Developed a campaign strategy ("Youth, Express Yourself") to connect the heritage brand Vlisco with Gen Z in the DRC. Conducted extensive situational analysis and proposed digital activations like TikTok challenges and exclusive WhatsApp communities.
+                        </p>
+                        <a href="#" class="text-purple-600 font-semibold text-sm hover:underline mt-auto">View Case Study <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 2: IKEA -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm card-hover border border-gray-100 flex flex-col">
+                    <div class="h-48 bg-blue-600 flex items-center justify-center">
+                        <h3 class="text-yellow-400 text-3xl font-serif font-bold">IKEA</h3>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-bold">CSR</span>
+                            <span class="px-3 py-1 bg-yellow-100 text-yellow-700 rounded-full text-xs font-bold">Strategy</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">IKEA vs. The Wicked Issue</h3>
+                        <p class="text-gray-600 text-sm mb-4 flex-1">
+                            Designed a Corporate Social Responsibility strategy tackling "Sedentarism". Proposed the "IKEA ON THE MOVE" collection and internal workplace policies to position IKEA as a purpose-driven organization promoting active lifestyles.
+                        </p>
+                        <a href="#" class="text-purple-600 font-semibold text-sm hover:underline mt-auto">View Case Study <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 3: Street Harassment -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm card-hover border border-gray-100 flex flex-col">
+                    <div class="h-48 bg-pink-600 flex items-center justify-center">
+                        <i class="fas fa-bullhorn text-white text-5xl"></i>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="px-3 py-1 bg-pink-100 text-pink-700 rounded-full text-xs font-bold">Social Impact</span>
+                            <span class="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-xs font-bold">Behavioral Change</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Combating Street Harassment</h3>
+                        <p class="text-gray-600 text-sm mb-4 flex-1">
+                            A mixed-method research project targeting nightlife behavior in Eindhoven. Developed interventions using humor and "nudge" theory (e.g., shape-shifting mirrors and posters) to discourage catcalling among young men.
+                        </p>
+                        <a href="#" class="text-purple-600 font-semibold text-sm hover:underline mt-auto">View Case Study <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 4: Oma's Soep -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm card-hover border border-gray-100 flex flex-col">
+                    <div class="h-48 bg-green-500 flex items-center justify-center">
+                        <i class="fas fa-hands-holding-heart text-white text-5xl"></i>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-xs font-bold">Ethnography</span>
+                            <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-bold">Volunteering</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Oma's Soep: Subculture Research</h3>
+                        <p class="text-gray-600 text-sm mb-4 flex-1">
+                            Participatory research into the volunteer subculture at "Oma's Soep", an initiative combatting elderly loneliness. Analyzed group dynamics, motivations, and the impact of intergenerational connection through cooking.
+                        </p>
+                        <a href="#" class="text-purple-600 font-semibold text-sm hover:underline mt-auto">View Case Study <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 5: Fontys ICM -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm card-hover border border-gray-100 flex flex-col">
+                    <div class="h-48 bg-purple-800 flex items-center justify-center">
+                        <i class="fas fa-university text-white text-5xl"></i>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-xs font-bold">Corp Comm</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-bold">Reputation</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Vision-Image Gap Project</h3>
+                        <p class="text-gray-600 text-sm mb-4 flex-1">
+                            Analyzed the gap between Fontys ICM's internal identity and its external media reputation. Proposed a proactive media strategy to position the institute as a thought leader in international education.
+                        </p>
+                        <a href="#" class="text-purple-600 font-semibold text-sm hover:underline mt-auto">View Case Study <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Section -->
+    <section id="cv" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold">My Journey</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Education & Ambitions -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 flex items-center gap-3 text-purple-700">
+                        <i class="fas fa-graduation-cap"></i> Education & Ambitions
+                    </h3>
+                    <div class="border-l-4 border-purple-200 ml-3 space-y-8">
+                        <!-- Future Ambition -->
+                        <div class="relative pl-8">
+                            <div class="absolute -left-2.5 top-1 w-4 h-4 bg-purple-800 rounded-full ring-4 ring-white"></div>
+                            <h4 class="text-lg font-bold">Master's in Communication</h4>
+                            <p class="text-purple-800 text-sm font-semibold mb-1">Upcoming Ambition | University of Tilburg</p>
+                            <p class="text-gray-600">Aiming to pursue the Pre-Master and subsequent Master's degree to deepen expertise in communication sciences.</p>
+                        </div>
+                        
+                        <div class="relative pl-8">
+                            <div class="absolute -left-2.5 top-1 w-4 h-4 bg-purple-600 rounded-full"></div>
+                            <h4 class="text-lg font-bold">Fontys University of Applied Sciences</h4>
+                            <p class="text-purple-600 text-sm mb-1">2024 - Current | Eindhoven, NL</p>
+                            <p class="text-gray-600">International Communication Management.</p>
+                        </div>
+                        <div class="relative pl-8">
+                            <div class="absolute -left-2.5 top-1 w-4 h-4 bg-purple-400 rounded-full"></div>
+                            <h4 class="text-lg font-bold">National College "Dimitrie Cantemir"</h4>
+                            <p class="text-purple-600 text-sm mb-1">2020 - 2024 | Onesti, RO</p>
+                            <p class="text-gray-600">Highschool Graduate with Baccalaureate in Sciences.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 flex items-center gap-3 text-purple-700">
+                        <i class="fas fa-briefcase"></i> Experience
+                    </h3>
+                    <div class="border-l-4 border-purple-200 ml-3 space-y-8">
+                        <div class="relative pl-8">
+                            <div class="absolute -left-2.5 top-1 w-4 h-4 bg-purple-600 rounded-full"></div>
+                            <h4 class="text-lg font-bold">Marketing & Comms Working Student</h4>
+                            <p class="text-purple-600 text-sm mb-1">Nov 2025 - Current | TNO, Eindhoven</p>
+                            <p class="text-gray-600">Internal communication, event organization, rebranding assistance, and critical thinking.</p>
+                        </div>
+                        <div class="relative pl-8">
+                            <div class="absolute -left-2.5 top-1 w-4 h-4 bg-purple-400 rounded-full"></div>
+                            <h4 class="text-lg font-bold">Sales Assistant</h4>
+                            <p class="text-purple-600 text-sm mb-1">Jan 2025 - Aug 2025 | Doppelganger, Eindhoven</p>
+                            <p class="text-gray-600">Customer service and sales support.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Volunteering Highlight -->
+            <div class="mt-16 bg-gradient-to-r from-purple-700 to-pink-600 rounded-2xl p-8 text-white">
+                <h3 class="text-2xl font-bold mb-4"><i class="fas fa-heart mr-2"></i> Volunteering</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-bold text-lg">Interact (Rotary)</h4>
+                        <p class="text-purple-100 text-sm">Organized charity events, sports competitions, and donations for social causes.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg">Vice-President Student Council</h4>
+                        <p class="text-purple-100 text-sm">Advocated for student rights and addressed issues like bullying.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Let's Create Something Together</h2>
+            <p class="text-gray-400 mb-10">I am always open to new opportunities, collaborations, and conversations about communication strategies and social impact.</p>
+            
+            <div class="flex flex-col md:flex-row justify-center gap-8">
+                <a href="mailto:biancamaria3232@gmail.com" class="flex items-center justify-center gap-3 px-8 py-4 bg-purple-700 rounded-lg hover:bg-purple-600 transition">
+                    <i class="fas fa-envelope"></i> biancamaria3232@gmail.com
+                </a>
+                <a href="tel:+40769336844" class="flex items-center justify-center gap-3 px-8 py-4 border border-gray-600 rounded-lg hover:bg-gray-800 transition">
+                    <i class="fas fa-phone"></i> (+40) 769 336 844
+                </a>
+            </div>
+            
+            <div class="mt-16 pt-8 border-t border-gray-800 text-gray-500 text-sm">
+                <p>&copy; 2025 Bianca Maria Ionita. All rights reserved.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
